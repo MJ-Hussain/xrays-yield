@@ -194,10 +194,9 @@ T_stack = stack.calculate_transmission(energies)
 ross = xd.RossPair.from_elements(
     element1="Ti", 
     element2="V", 
-    target_band=(4.5 * keV, 5.5 * keV),
-    energies=energies
+    t1_initial=5.0 * um
 )
-ross.balance_thicknesses(t1_initial=5.0 * um)
+bal_res = ross.balance_thickness(t1=5.0 * um, energies=energies)
 delta_T = ross.transmission_difference(energies)
 ```
 
