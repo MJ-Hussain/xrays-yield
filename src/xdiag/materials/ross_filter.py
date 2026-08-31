@@ -64,12 +64,14 @@ class RossPair(SerializableMixin):
         return float(np.max(self.transmission_difference(energies)))
 
     def transmission_difference(
-        self, energy_keV: Union[float, np.ndarray]
+        self, energy_keV: Union[float, np.ndarray], signed: bool = False
     ) -> Union[float, np.ndarray]:
-        """Calculate differential transmission Delta T(E) = |T1(E) - T2(E)|."""
+        """
+        Calculate differential transmission Delta T(E) = |T1(E) - T2(E)| (or signed if signed=True).
+        """
         t1 = self.filter1.calculate_transmission(energy_keV)
         t2 = self.filter2.calculate_transmission(energy_keV)
-        diff = np.abs(t1 - t2)
+        diff = (t1 - t2) if signed else np.abs(t1 - t2)
         if np.isscalar(energy_keV) or (
             isinstance(energy_keV, np.ndarray) and energy_keV.ndim == 0
         ):
