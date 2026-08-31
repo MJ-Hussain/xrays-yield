@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xdiag"
+version = "0.1.0"
+description = "Modular Python scientific library for X-ray diagnostics, transmission, Ross filter pairs, spectroscopy, and yield analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "M. J. Hussain" }]
+dependencies = [
+    "numpy>=1.22.0",
+    "scipy>=1.9.0",
+    "matplotlib>=3.5.0",
+    "xraydb>=4.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
