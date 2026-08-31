@@ -1,0 +1,20 @@
+Transmission
+- transmission of given material
+- transmission of given material stack
+- export the transmission data to csv
+Ross Filter
+- transmission difference of two material/stack given material and thicknesses
+- given energy band approximation, find materials and thicknesses
+- given energy band approximation, given available materials and their thicknesses, find suitable ross filter pair
+- given energy range, given available materials and their thicknesses, find suitable band pairs that can be formed
+Spectrum
+- planckian spectrum at given temperature
+- gaussian, triangular and other spectrum generation
+- spectrum import/export csv other txt format
+- spectrum estmation using different methods e.g., from given transmission data
+Yield
+- PIN signal processing
+- PIN sensitivity data processing
+- transmission data from transmission class
+- area data from PIN data or input
+- spectrum data read or from spectrum class
