@@ -3,6 +3,8 @@
 > **Living Architecture Document**  
 > *Status:* Draft / Active Design  
 > *Package Name:* `xdiag` (alias: `xraydiag`)  
+> *Target Environment:* Python 3.11.9 (compatible with >=3.10)  
+> *XrayDB Documentation:* [https://xraypy.github.io/XrayDB/](https://xraypy.github.io/XrayDB/)  
 > *Target Domain:* High-Energy-Density Physics (HEDP), Pulsed Power (Z-pinch, Laser Plasma, Plasma Focus, X-pinch), Synchrotron & Laboratory X-Ray Diagnostics.
 
 ---
